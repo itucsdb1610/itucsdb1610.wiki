@@ -1,1 +1,8 @@
-Welcome to the itucsdb1610 wiki!
+Artskull will be the social platform about performing arts. Project is based on Python 3.5 with Flask library to work with PostgreSQL.
+
+Project is currently working on IBM|Bluemix platform. It can be accessed via following link.
+[Access to Bluemix page.](http://itucsdb1610.mybluemix.net)
+
+##Works of project's members:
+
+[Muhammed Kadir Yücel](https://github.com/itucsdb1610/itucsdb1610/wiki/Muhammed-Kadir-Y%C3%BCcel's-Works)
