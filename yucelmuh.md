@@ -1,5 +1,5 @@
 #Milestone 2
-
+## Page for yucelmuh -> Muhammed Kadir Yücel (150140119)
 **layout.html**
 Page that is base page template. Contents inside black bars represent the layout page. Between these black bars, other pages will be represented. For test purposes, on Bluemix, layout works like user logged in!
 
