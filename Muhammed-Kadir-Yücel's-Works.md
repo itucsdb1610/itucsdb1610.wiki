@@ -1,2 +1,18 @@
 #Milestone 2
-In this section there will be contents about Project milestone 2.
+
+**layout.html**
+Page that is base page template. Contents inside black bars represent the layout page. Between these black bars, other pages will be represented. For test purposes, on Bluemix, layout works like user logged in!
+
+_**After user logs in, top part**_
+[![afterloginto.png](https://s15.postimg.org/xjfi2o8kb/afterloginto.png)](https://postimg.org/image/upccp86dz/)
+
+_**Before user logs in, top par**_
+[![beforeloginto.png](https://s22.postimg.org/wzptqpy81/beforeloginto.png)](https://postimg.org/image/nrxla0r5p/)
+
+_**Bottom part**_
+[![bottompart.png](https://s4.postimg.org/i2l40qnsd/bottompart.png)](https://postimg.org/image/is3wd3obt/)
+
+
+**index.html**
+Page that shows for guest users. It has signup form, summary of trending performing arts and little information about platform.
+[![shot-20161016-2837-1tjls9y.jpg](https://s21.postimg.org/hpm0az0fb/shot_20161016_2837_1tjls9y.jpg)](https://postimg.org/image/n10wvomhv/)
