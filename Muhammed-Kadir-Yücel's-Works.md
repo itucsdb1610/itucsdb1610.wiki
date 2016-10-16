@@ -6,7 +6,7 @@ Page that is base page template. Contents inside black bars represent the layout
 _**After user logs in, top part**_
 [![afterloginto.png](https://s15.postimg.org/xjfi2o8kb/afterloginto.png)](https://postimg.org/image/upccp86dz/)
 
-_**Before user logs in, top par**_
+_**Before user logs in, top part**_
 [![beforeloginto.png](https://s22.postimg.org/wzptqpy81/beforeloginto.png)](https://postimg.org/image/nrxla0r5p/)
 
 _**Bottom part**_
