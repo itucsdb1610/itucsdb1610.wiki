@@ -2,4 +2,4 @@
 
 timeline.html page is a first page user interact after login. There are content of followings and recommended plays.
 
-![timeline](C:\Users\mloz\Desktop\Ekran Alıntısı.JPG)
+![timeline](https://postimg.org/image/dr1sz5l9h/)
