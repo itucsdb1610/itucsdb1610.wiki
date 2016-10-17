@@ -16,3 +16,7 @@ _**Bottom part**_
 **index.html**
 Page that shows for guest users. It has signup form, summary of trending performing arts and little information about platform.
 [![shot-20161016-2837-1tjls9y.jpg](https://s21.postimg.org/hpm0az0fb/shot_20161016_2837_1tjls9y.jpg)](https://postimg.org/image/n10wvomhv/)
+
+**searchresult.html**
+This page will list results for search queries.
+[![searchresults.png](https://s21.postimg.org/ghd8temqf/searchresults.png)](https://postimg.org/image/e01hm52tv/)
