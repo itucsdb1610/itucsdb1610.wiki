@@ -12,3 +12,5 @@ Project is currently working on IBM|Bluemix platform. It can be accessed via fol
 [Furkan Özçelik](https://github.com/itucsdb1610/itucsdb1610/wiki/ozcelikfu)
 
 [Doğay Kamar](https://github.com/itucsdb1610/itucsdb1610/wiki/Do%C4%9Fay-Kamar)
+
+[Murat Özkök](https://github.com/itucsdb1610/itucsdb1610/wiki/Murat-%C3%96zk%C3%B6k)
