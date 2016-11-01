@@ -1,16 +1,16 @@
 # Furkan Özçelik 150140128
 # Project Milestone 4
 ***
-![content html](https://s17.postimg.org/iekjhab7f/admin.jpg[/img)
+![admin html](https://s17.postimg.org/iekjhab7f/admin.jpg[/img)
 ***
 ***
-![content html](https://s17.postimg.org/6e3ouat6j/contentdelete.jpg)
+![contentdelete html](https://s17.postimg.org/6e3ouat6j/contentdelete.jpg)
 ***
 ***
-![content html](https://s17.postimg.org/xd7jpgfnf/contentedit.jpg)
+![contentedit html](https://s17.postimg.org/xd7jpgfnf/contentedit.jpg)
 ***
 ***
-![content html](https://s17.postimg.org/g17740m63/contentslist.jpg)
+![contentslist html](https://s17.postimg.org/g17740m63/contentslist.jpg)
 ***
 # Project Milestone 2
 ##-> "/content" page
