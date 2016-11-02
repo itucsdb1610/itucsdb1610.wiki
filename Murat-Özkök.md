@@ -2,13 +2,12 @@
 List Comments option is added under the "Manage Comments" title in the Admin Panel Menu. Comment INSERT to comments table can be done from Timeline.html. After inserting, all comments can be SELECTed and listed. Also DROP table option is added under of list.
 ![](https://s12.postimg.org/8f5dhhnhp/m41.jpg)
 ![](https://s12.postimg.org/6buy9tnot/m42.jpg)
-
-#Milestone 2 of Murat Özkök
-contentadmin.html is template of admin panel. There is an example, adding content operation, in left side of content. Menu of the admin panel is presented in right side of content. 
-![Screenshot of contentadmin.html](https://s13.postimg.org/i5jnoreaf/wiki.jpg)
-
 Edit Comment and Delete option is under of each comment. UPDATE and DELETE SQL commands are used there.
 ![Edit](https://s22.postimg.org/sh55lrdld/m43.jpg)
 After clicking delete, a confirm page come.
 ![](https://s16.postimg.org/942rynr6d/m44.jpg)
 ![](https://s16.postimg.org/id4y8s02d/m45.jpg)
+#Milestone 2 of Murat Özkök
+contentadmin.html is template of admin panel. There is an example, adding content operation, in left side of content. Menu of the admin panel is presented in right side of content. 
+![Screenshot of contentadmin.html](https://s13.postimg.org/i5jnoreaf/wiki.jpg)
+
