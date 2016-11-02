@@ -1,3 +1,8 @@
+#Milestone 4 of Murat Özkök
+List Comments option is added under the "Manage Comments" title in the Admin Panel Menu. Comment INSERT to comments table can be done from Timeline.html. After inserting, all comments can be SELECTed and listed. Also DROP table option is added under of list.
+![](https://s12.postimg.org/58atxv31l/m41.jpg)
+![](https://s12.postimg.org/mmv26506h/m42.jpg)
+
 #Milestone 2 of Murat Özkök
 contentadmin.html is template of admin panel. There is an example, adding content operation, in left side of content. Menu of the admin panel is presented in right side of content. 
 ![Screenshot of contentadmin.html](https://s13.postimg.org/i5jnoreaf/wiki.jpg)
