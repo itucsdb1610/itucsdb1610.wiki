@@ -6,4 +6,4 @@ timeline.html page is a first page user interact after login. There are posts of
 
 In this section new posts can be added by user
 
-[![Ekran Alıntısı.jpg](http://prntscr.com/d3ef30)](http://prntscr.com/d3ef30)
+![add](http://prntscr.com/d3egbk)
