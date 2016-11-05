@@ -7,3 +7,15 @@ timeline.html page is a first page user interact after login. There are posts of
 In this section new posts can be added by user
 
 ![add](http://image.prntscr.com/image/4df40ab5dcbf4f938a647fa0a44aa69b.png)
+
+That boxes are post that can be updated or deleted.
+
+![box](http://image.prntscr.com/image/8ddeb80e43d141d2864bcb1772cdb37a.png)
+
+Update Page
+
+![update page](http://image.prntscr.com/image/714158f07830482ebd07759da87fa8d3.png)
+
+Delete Page
+
+![delete page](http://image.prntscr.com/image/656fe961ac2b4739adfea5d7b1c87a26.png)
