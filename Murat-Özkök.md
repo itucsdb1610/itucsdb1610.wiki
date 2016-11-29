@@ -1,3 +1,6 @@
+#Milestone 5 of Murat Özkök
+Link between Comments and Actions tables are established with 'actionid' foreign key. Comments is shown after the action they are linked to.
+![](https://s21.postimg.org/xrojnimiv/m51.png)
 #Milestone 4 of Murat Özkök
 List Comments option is added under the "Manage Comments" title in the Admin Panel Menu. Comment INSERT to comments table can be done from Timeline.html. After inserting, all comments can be SELECTed and listed. Also DROP table option is added under of list.
 ![](https://s12.postimg.org/8f5dhhnhp/m41.jpg)
