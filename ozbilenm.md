@@ -17,7 +17,7 @@ Users can see posts of own users and following users on home page (timeline) whi
 
 As can see user(ppp) can see following's(murat ozkok) post.
 
-![](http://i.hizliresim.com/8PlOZr.png)
+![](http://i.hizliresim.com/vXgGZR.png)
 
 #Milestone 4
 
