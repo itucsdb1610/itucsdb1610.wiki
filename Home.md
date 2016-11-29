@@ -3,6 +3,9 @@ Artskull will be the social platform about performing arts. Project is based on 
 Project is currently working on IBM|Bluemix platform. It can be accessed via following link.
 [Access to Bluemix page.](http://itucsdb1610.mybluemix.net)
 
+**Notice for Testers**
+To access the web site's content every person has to sign up. Users can sign up from, "Sign Up" form at index page. Users will be redirected to login page to access content if they are not logged in. For now, everyone can access admin panel to test contents.
+
 ##Works of project's members:
 
 [Muhammed Kadir Yücel](https://github.com/itucsdb1610/itucsdb1610/wiki/Muhammed-Kadir-Y%C3%BCcel's-Works)
