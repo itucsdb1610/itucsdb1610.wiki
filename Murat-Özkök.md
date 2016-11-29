@@ -1,5 +1,5 @@
 #Milestone 5 of Murat Özkök
-Link between Comments and Actions tables are established with 'actionid' foreign key. Comments is shown after the action they are linked to. Modify and Delete options for both actions and comments is ready on their right side.
+Link between Comments and Actions tables are established with 'actionid' foreign key. Comments is shown after the action they are linked to without a special user operation. Modify and Delete options for both actions and comments is ready on their right side.
 ![](https://s21.postimg.org/xrojnimiv/m51.png)
 As a new option, Delete all comments linked to a post option is added to actions. Confirm for delete all comments of an action screenshot is below:
 ![](https://s18.postimg.org/q755540ax/m52.png)
