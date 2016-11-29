@@ -1,6 +1,6 @@
-## Page for yucelmuh -> Muhammed Kadir Yücel (150140119)
-#Milestone 5
-**Genres that Users Interested In**
+# Page for yucelmuh -> Muhammed Kadir Yücel (150140119)
+##Milestone 5
+### Genres that Users Interested In
 For this milestone we have improved the application, now application understands which user logged in to system and each user can add genres to their profile that thay are interested in. Genre table, holds user's username(which is primary key for users table) as a foreign key that references users table and holds genre and also importance of genre. Importance of genre can be thought as order of genre. User gives points to the genres, for example a user can like Comedy genre but hate the Horror genre.
 
 **Listing Genres**
@@ -20,6 +20,14 @@ On the genre edit page, users can see a list of genres they have added to their 
 
 **Deleting Genres**
 To delete the information about genre that they have added to their profile. Users can click button named "Delete" near to the genre, genre will be deleted immediately and user will be redirected to the users list page.
+
+### User Following Mechanism
+Application got new feature that users can follow each other and users will be able to see users' actions that they are following. Each user can follow or unfollow other users but goint to other users' profile pages. Users can find other users from search box, search function will search for user's real name and surname, their username and their email addresses.
+
+** Listing Follow Lists **
+User can list himself/herself follow list and also other users' list, to do that user should go to the required profile page. It can be seen that profile will show number of people that user follows and number of people that are following user. If user clicks that link a list of users will be shown on screen. USERFOLLOW table holds 2 usernames that are referencing users table one of them for follower and one of them for followed user, also this table holds following date and time.
+
+
 
 #Milestone 4
 **User Signup**
