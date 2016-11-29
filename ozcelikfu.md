@@ -1,4 +1,36 @@
 # Furkan Özçelik 150140128
+# Project Milestone 5
+
+New Table Stage is Added
+Stage table shows Stage's Name,Location,Capacity and Picture
+
+Stages can be added in Admin Panel
+![stagelist html](https://s13.postimg.org/730tfi9nb/Stage_Add.jpg)
+
+Stages can be listed by link in Admin Panel
+![stagelist html](https://s13.postimg.org/5f69ell5j/Stages_List.jpg)
+
+Stages can be updated or deleted by clicking links in stages list.
+![stagelist html](https://s13.postimg.org/514xf011z/Stage_Edit.jpg)
+![stagelist html](https://s13.postimg.org/4ac797yon/Stage_Delete.jpg)
+
+New Table Play is Added
+Play table shows a individual theater play will going to be played where and when.
+
+Plays can be added in Admin Panel
+![stagelist html](https://s13.postimg.org/9f8td3m8n/Play_Add.jpg)
+
+Plays can be listed by link in Admin Panel
+![stagelist html](https://s13.postimg.org/iquva1ys7/Plays_List.jpg)
+
+Plays can be updated or deleted by clicking links in stages list.
+![stagelist html](https://s13.postimg.org/jrv3z6frr/Play_Edit.jpg)
+![stagelist html](https://s13.postimg.org/fhgg3laon/Play_Delete.jpg)
+
+User can see where the theater play will be performed in content page, in "On Stages" section.
+![stagelist html](https://s13.postimg.org/jo1aixaaf/On_stages_in_Content.jpg)
+
+
 # Project Milestone 4
 
 Contents list can be accessed by a link in admin panel. Admins can also use this page for editing and deleting purposes. Contents list page uses "SELECT" function in database and fetches all of the contents. Every content page can be accessed by contents list through link from title or picture of content like seen in second screenshot.
