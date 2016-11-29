@@ -24,10 +24,24 @@ To delete the information about genre that they have added to their profile. Use
 ### User Following Mechanism
 Application got new feature that users can follow each other and users will be able to see users' actions that they are following. Each user can follow or unfollow other users but goint to other users' profile pages. Users can find other users from search box, search function will search for user's real name and surname, their username and their email addresses.
 
-** Listing Follow Lists **
+**Listing Follow Lists**
 User can list himself/herself follow list and also other users' list, to do that user should go to the required profile page. It can be seen that profile will show number of people that user follows and number of people that are following user. If user clicks that link a list of users will be shown on screen. USERFOLLOW table holds 2 usernames that are referencing users table one of them for follower and one of them for followed user, also this table holds following date and time.
 
+[![following_users.jpg](https://s17.postimg.org/qjviqqokf/following_users.jpg)](https://postimg.org/image/zewd19dcr/)
 
+[![follow_list_user.jpg](https://s13.postimg.org/en4ot940n/follow_list_user.jpg)](https://postimg.org/image/w0ez83zbn/)
+
+**Following A User**
+If user enters a profile that he/she does not follow, ther will be a green button named as "Follow" next to the name of the user. If user clicks the follow button, he/she will follow that user. It will add a tuple that will contain following user's username, followed user's username and current time to table.
+
+[![user_follow.jpg](https://s22.postimg.org/bg6gfvmkx/user_follow.jpg)](https://postimg.org/image/3nfsnwglp/)
+
+**Unfollowing A User**
+If user enters a profile that he/she already followed before. There will be red button named as "Unfollow" will appear next to the user's name. If user clicks that button, tuple will be deleted from table that contains following as logged in user, followed as username of profile page.
+
+[![user_unfollow.jpg](https://s22.postimg.org/c2bypn2m9/user_unfollow.jpg)](https://postimg.org/image/5omvmdxq5/)
+
+Since editing following status would be meaningless, we didnot implemented update operation for user follows. User can follow and unfollow each other user.
 
 #Milestone 4
 **User Signup**
