@@ -1,6 +1,8 @@
 #Milestone 5 of Murat Özkök
-Link between Comments and Actions tables are established with 'actionid' foreign key. Comments is shown after the action they are linked to.
+Link between Comments and Actions tables are established with 'actionid' foreign key. Comments is shown after the action they are linked to. Modify and Delete options for both actions and comments is ready on their right side.
 ![](https://s21.postimg.org/xrojnimiv/m51.png)
+As a new option, Delete all comments linked to a post option is added to actions. Confirm for delete all comments of an action screenshot is below:
+![](https://s18.postimg.org/q755540ax/m52.png)
 #Milestone 4 of Murat Özkök
 List Comments option is added under the "Manage Comments" title in the Admin Panel Menu. Comment INSERT to comments table can be done from Timeline.html. After inserting, all comments can be SELECTed and listed. Also DROP table option is added under of list.
 ![](https://s12.postimg.org/8f5dhhnhp/m41.jpg)
