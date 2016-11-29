@@ -4,7 +4,20 @@
 In this milestone application becomes user interactive. Users can comment about plays, and follow other users. My work of this milestone is create connection between action-content tables and action-users tables. Now users can comment on contents and commentaries(posts) lists on their timeline. Also users can see following users on timeline.
 
 Users can go contents through contents lists which is can be accesible on footer and can comment about conten in this page. They also can see other users comments on this page.
+
 ![](http://i.hizliresim.com/pXRAYn.png)
+
+In this sections users can add new comment and can see other users commentaries.
+
+![](http://i.hizliresim.com/r6g4V1.png)
+
+Users can see posts of own users and following users on home page (timeline) which is accessible on footer.
+
+![](http://i.hizliresim.com/5L80MM.png)
+
+As can see user(ppp) can see following's(murat ozkok) post.
+
+![](http://i.hizliresim.com/8PlOZr.png)
 
 #Milestone 4
 
