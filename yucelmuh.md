@@ -1,4 +1,26 @@
 ## Page for yucelmuh -> Muhammed Kadir Yücel (150140119)
+#Milestone 5
+**Genres that Users Interested In**
+For this milestone we have improved the application, now application understands which user logged in to system and each user can add genres to their profile that thay are interested in. Genre table, holds user's username(which is primary key for users table) as a foreign key that references users table and holds genre and also importance of genre. Importance of genre can be thought as order of genre. User gives points to the genres, for example a user can like Comedy genre but hate the Horror genre.
+
+**Listing Genres**
+Genres of users that they are interestedin are listing on their own profile which ordered by importance.
+
+[![select_genres.jpg](https://s18.postimg.org/89nrktlhl/select_genres.jpg)](https://postimg.org/image/9bxy3d4at/)
+
+**Adding Genres**
+Users can add genres by editing their profile info. To edit their profile info, users should go to their profile page first and they can find a "Pencil" iconed button that will redirect them to their profile edit page. On this page, users can find button named as "Edit Genres" button, clicking this button will redirect them to genre editing page. On this page, users should choose genre and importance of genre for them then click add button. If a genre added before, user could not be able to add it again. To change a genre's importance user should edit the genre from the given list below adding form.
+
+[![add_genres.jpg](https://s14.postimg.org/lk5c09cb5/add_genres.jpg)](https://postimg.org/image/uf66as13h/)
+
+**Editing Genres**
+On the genre edit page, users can see a list of genres they have added to their list. Users can click the button named "Edit" of the required genre that they want to edit. Users can only edit the importance of that genre.
+
+[![edit_genre.jpg](https://s14.postimg.org/w5syyg1q9/edit_genre.jpg)](https://postimg.org/image/gkbnehprx/)
+
+**Deleting Genres**
+To delete the information about genre that they have added to their profile. Users can click button named "Delete" near to the genre, genre will be deleted immediately and user will be redirected to the users list page.
+
 #Milestone 4
 **User Signup**
 Where adding into USERS table occurs with "INSERT INTO..." query. Sign Up(user adding) form resides in index.html#signupform. User has to fill all boxes given in the form. When user clicks "Sign Up" button, user will be added to table, for test purposes there is "DROP table" button to delete table from database.
